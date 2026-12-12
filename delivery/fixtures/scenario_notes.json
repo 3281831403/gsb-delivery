@@ -1,0 +1,53 @@
+{
+  "leaf": [],
+  "near_tick": null,
+  "dead": [
+    26,
+    27
+  ],
+  "jump_overlap": 8,
+  "leaf_done": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "jump_gap_index": 9,
+  "leaf_crossing": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "near_tick_fractional": 18,
+  "leaf_remain": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "conflict_pair": [
+    7,
+    17
+  ],
+  "petal_block": [
+    20,
+    21,
+    22,
+    23,
+    24
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "readers": [
+    {
+      "reader": "DstReader",
+      "matched": 7,
+      "duplicates": 1,
+      "movement_misreads": 1,
+      "readback_missing": 1,
+      "unclaimed": 1,
+      "near_tick_hits": 0
+    },
+    {
+      "reader": "GcodeReader",
+      "matched": 9,
+      "duplicates": 0,
+      "movement_misreads": 0,
+      "readback_missing": 1,
+      "unclaimed": 0,
+      "near_tick_hits": 4
+    }
+  ],
+  "reader_disagreements": [
+    {
+      "original_index": 10,
+      "reader_states": {
+        "DstReader": false,
+        "GcodeReader": true
+      }
+    },
+    {
+      "original_index": 11,
+      "reader_states": {
+        "DstReader": false,
+        "GcodeReader": true
+      }
+    }
+  ],
+  "ledger": {
+    "done": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      10,
+      11
+    ],
+    "remain": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27
+    ],
+    "movement": [
+      8,
+      9,
+      20
+    ],
+    "unclaimed_points": [
+      {
+        "reader": "DstReader",
+        "readback_index": 8,
+        "x": 300,
+        "y": 170,
+        "movement_source": 9
+      }
+    ],
+    "physical_count_once": 23
+  },
+  "back_segment": {
+    "entry_original_index": 12,
+    "last_done_original_index": 11,
+    "entry_jump_delta": [
+      90,
+      7
+    ],
+    "included_original_indices": [
+      9,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "join_conflicts": [
+      {
+        "done_index": 7,
+        "remain_index": 17,
+        "distance": 4.47213595499958,
+        "limit": 8.0
+      }
+    ],
+    "dead_color_blocks": [
+      2
+    ],
+    "peak_displacement": 0.0
+  },
+  "outputs": {
+    "dst": "delivery/output/back_segment.dst",
+    "gcode": "delivery/output/back_segment.gcode",
+    "json_master": "delivery/output/back_segment_master.json",
+    "audit_csv": "delivery/output/audit_by_original_index.csv"
+  }
+}

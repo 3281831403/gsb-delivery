@@ -1,0 +1,179 @@
+{
+    "threadlist": [
+        {
+            "color": "#00aa00",
+            "description": "leaf-green",
+            "catalog_number": null,
+            "details": null,
+            "brand": "FIX",
+            "chart": null,
+            "weight": null
+        },
+        {
+            "color": "#aa0000",
+            "description": "petal-red",
+            "catalog_number": null,
+            "details": null,
+            "brand": "FIX",
+            "chart": null,
+            "weight": null
+        },
+        {
+            "color": "#0000aa",
+            "description": "dead-blue",
+            "catalog_number": null,
+            "details": null,
+            "brand": "FIX",
+            "chart": null,
+            "weight": null
+        }
+    ],
+    "stitches": [
+        [
+            100,
+            100,
+            "STITCH"
+        ],
+        [
+            120,
+            103,
+            "STITCH"
+        ],
+        [
+            140,
+            110,
+            "STITCH"
+        ],
+        [
+            155,
+            122,
+            "STITCH"
+        ],
+        [
+            168,
+            130,
+            "STITCH"
+        ],
+        [
+            180,
+            140,
+            "STITCH"
+        ],
+        [
+            200,
+            146,
+            "STITCH"
+        ],
+        [
+            220,
+            150,
+            "STITCH"
+        ],
+        [
+            220,
+            150,
+            "TRIM"
+        ],
+        [
+            300,
+            170,
+            "JUMP"
+        ],
+        [
+            420,
+            180,
+            "STITCH"
+        ],
+        [
+            520,
+            188,
+            "STITCH"
+        ],
+        [
+            610,
+            195,
+            "STITCH"
+        ],
+        [
+            640,
+            200,
+            "STITCH"
+        ],
+        [
+            590,
+            190,
+            "STITCH"
+        ],
+        [
+            470,
+            182,
+            "STITCH"
+        ],
+        [
+            330,
+            172,
+            "STITCH"
+        ],
+        [
+            224,
+            152,
+            "STITCH"
+        ],
+        [
+            333,
+            177,
+            "STITCH"
+        ],
+        [
+            0,
+            0,
+            "COLOR_CHANGE"
+        ],
+        [
+            -300,
+            -200,
+            "JUMP"
+        ],
+        [
+            -260,
+            -150,
+            "STITCH"
+        ],
+        [
+            -220,
+            -120,
+            "STITCH"
+        ],
+        [
+            -180,
+            -150,
+            "STITCH"
+        ],
+        [
+            -140,
+            -200,
+            "STITCH"
+        ],
+        [
+            0,
+            0,
+            "COLOR_CHANGE"
+        ],
+        [
+            110,
+            105,
+            "STITCH"
+        ],
+        [
+            130,
+            112,
+            "STITCH"
+        ],
+        [
+            0,
+            0,
+            "END"
+        ]
+    ],
+    "extras": {}
+}

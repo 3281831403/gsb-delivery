@@ -1,0 +1,114 @@
+{
+    "threadlist": [
+        {
+            "color": "#00aa00",
+            "description": "leaf-green",
+            "catalog_number": null,
+            "details": null,
+            "brand": "FIX",
+            "chart": null,
+            "weight": null
+        },
+        {
+            "color": "#aa0000",
+            "description": "petal-red",
+            "catalog_number": null,
+            "details": null,
+            "brand": "FIX",
+            "chart": null,
+            "weight": null
+        },
+        {
+            "color": "#0000aa",
+            "description": "dead-blue",
+            "catalog_number": null,
+            "details": null,
+            "brand": "FIX",
+            "chart": null,
+            "weight": null
+        }
+    ],
+    "stitches": [
+        [
+            610,
+            195,
+            "JUMP"
+        ],
+        [
+            300,
+            170,
+            "JUMP"
+        ],
+        [
+            610,
+            195,
+            "STITCH"
+        ],
+        [
+            640,
+            200,
+            "STITCH"
+        ],
+        [
+            590,
+            190,
+            "STITCH"
+        ],
+        [
+            470,
+            182,
+            "STITCH"
+        ],
+        [
+            330,
+            172,
+            "STITCH"
+        ],
+        [
+            224,
+            152,
+            "STITCH"
+        ],
+        [
+            333,
+            177,
+            "STITCH"
+        ],
+        [
+            0,
+            0,
+            "COLOR_CHANGE"
+        ],
+        [
+            -300,
+            -200,
+            "JUMP"
+        ],
+        [
+            -260,
+            -150,
+            "STITCH"
+        ],
+        [
+            -220,
+            -120,
+            "STITCH"
+        ],
+        [
+            -180,
+            -150,
+            "STITCH"
+        ],
+        [
+            -140,
+            -200,
+            "STITCH"
+        ],
+        [
+            0,
+            0,
+            "END"
+        ]
+    ],
+    "extras": {}
+}

@@ -1,0 +1,12 @@
+{
+  "machine_A": {
+    "format": "dst",
+    "tick": 1,
+    "alignment_tolerance": 0
+  },
+  "machine_B": {
+    "format": "gcode",
+    "tick": 10,
+    "alignment_tolerance": 2
+  }
+}

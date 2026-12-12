@@ -1,0 +1,14 @@
+{
+  "source": "machine-A controller stitch log",
+  "completed_original_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "note": "i4 physically complete but missing from damaged DST export"
+}
